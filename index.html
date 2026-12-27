@@ -17,7 +17,14 @@
 import {initializeApp} from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
 import {getAuth,onAuthStateChanged,createUserWithEmailAndPassword,signInWithEmailAndPassword,signOut,setPersistence,browserLocalPersistence} from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
 import {getFirestore,doc,setDoc,getDoc,serverTimestamp} from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
-const firebaseConfig={apiKey:"AIzaSyAnfwLJQ4PpSj10REdLLENbRLMNDQiw4-g",authDomain:"reddy-anna-games.firebaseapp.com",projectId:"reddy-anna-games",storageBucket:"reddy-anna-games.firebasestorage.app",messagingSenderId:"659484127023",appId:"1:659484127023:web:7c951ad6208cb7d9defbda"};
+const firebaseConfig = {
+  apiKey: "AIzaSyAnfWlJQ4PpSj1OREdLLENbRLMNDqiw4-g",
+  authDomain: "reddy-anna-games.firebaseapp.com",
+  projectId: "reddy-anna-games",
+  storageBucket: "reddy-anna-games.firebasestorage.app",
+  messagingSenderId: "659484127023",
+  appId: "1:659484127023:web:7c951ad6208cb7d9defbda"
+};
 const app=initializeApp(firebaseConfig),auth=getAuth(app),db=getFirestore(app),$=id=>document.getElementById(id);
 setPersistence(auth,browserLocalPersistence).catch(console.error);
 function message(t){$('message').textContent=t}
